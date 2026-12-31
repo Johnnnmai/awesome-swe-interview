@@ -67,6 +67,6 @@ Based on the data, the highest-leverage preparation areas for a generalist SWE r
 
 ## Resources
 
-- [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe)
+- [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM)
 - [Stack Overflow Developer Survey 2024](https://survey.stackoverflow.co/2024/)
 - [levels.fyi for compensation data by role](https://www.levels.fyi/)

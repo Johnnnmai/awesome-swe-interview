@@ -22,4 +22,4 @@ Each session is based on real data and practitioner experience. These are not mo
 
 ## About the Series
 
-These webinars are companion material to [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe). The book covers the full interview lifecycle with 200+ real examples. These sessions go deeper on specific topics with live discussion and Q&A.
+These webinars are companion material to [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM). The book covers the full interview lifecycle with 200+ real examples. These sessions go deeper on specific topics with live discussion and Q&A.

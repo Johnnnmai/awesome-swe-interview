@@ -1,6 +1,6 @@
 # Software Engineering Jobs Analysis
 
-From [The 0→1 SWE Interview Playbook](https://valenx.org/books/swe)
+From [The 0→1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM)
 
 Generated from 1,200+ job descriptions collected from builtin.com (January 2026).
 

@@ -52,7 +52,7 @@ The DSA portion alone takes most PMs 3-4 months. System design requires understa
 
 But the PMs who make it through become uniquely valuable. They ship features that matter, reduce scope creep because they understand business context, and communicate with stakeholders in ways most engineers cannot.
 
-For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://valenx.org/books/swe).
+For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Your Advantage

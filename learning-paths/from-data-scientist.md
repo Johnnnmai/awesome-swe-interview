@@ -49,7 +49,7 @@ Data scientists who only work in notebooks and never ship production code face a
 
 But if you have ever built data pipelines, maintained production ML models, or contributed to backend services, the gap is much smaller. The key is demonstrating that you can write code that other engineers can maintain and that runs reliably at scale.
 
-For a structured approach to SWE interviews with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://valenx.org/books/swe).
+For a structured approach to SWE interviews with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Your Advantage

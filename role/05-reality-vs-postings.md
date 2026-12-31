@@ -1,6 +1,6 @@
 # Software Engineer Role: Reality vs. Job Postings
 
-From [The 0→1 SWE Interview Playbook](https://valenx.org/books/swe)
+From [The 0→1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM)
 
 Based on discussions from Reddit (r/cscareerquestions, r/experienceddevs, r/SoftwareEngineering), Blind, Hacker News, and interviews with practicing engineers (January 2026).
 

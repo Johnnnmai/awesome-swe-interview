@@ -51,7 +51,7 @@ The interview process is designed around CS fundamentals, and it will test exact
 
 The other gap is professional engineering culture. Self-taught developers sometimes write code that works but is hard for others to maintain. Learning to write clean, tested, documented code for a team context is a separate skill from writing code that works.
 
-For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://valenx.org/books/swe).
+For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Your Advantage

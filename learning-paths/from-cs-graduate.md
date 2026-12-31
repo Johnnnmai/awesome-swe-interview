@@ -54,7 +54,7 @@ Second, many CS graduates have never shipped production software. Your capstone 
 
 The companies that interview well and hire well know that CS fundamentals are necessary but not sufficient. They want engineers who can also write clean code, work in teams, and handle the messy reality of production systems.
 
-For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://valenx.org/books/swe).
+For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Your Advantage

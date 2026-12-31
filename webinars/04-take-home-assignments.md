@@ -66,6 +66,6 @@ Deploy it. If the assignment is a web application, deploy it somewhere free (Ver
 
 ## Resources
 
-- [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe)
+- [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM)
 - [How to write a technical README](https://www.makeareadme.com/)
 - [GitHub: take-home assignment examples](https://github.com/topics/take-home-assignment)

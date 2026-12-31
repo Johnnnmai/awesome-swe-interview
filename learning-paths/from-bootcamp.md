@@ -52,7 +52,7 @@ Many bootcamp graduates hit a ceiling at their first or second job because they 
 
 The good news: bootcamp graduates who invest in fundamentals often outperform CS graduates in practical settings because they have both building skills and theoretical knowledge.
 
-For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://valenx.org/books/swe).
+For interview preparation with 200+ real examples, check out [The 0->1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Your Advantage
