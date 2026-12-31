@@ -44,6 +44,6 @@ A: How much of software engineering is communication. Writing clear commit messa
 
 ## Resources Mentioned
 
-- [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe)
+- [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM)
 - [A Day in the Life of a Software Engineer at Google (YouTube)](https://www.youtube.com/results?search_query=day+in+the+life+software+engineer+google)
 - [The Pragmatic Engineer: What engineering managers look for](https://newsletter.pragmaticengineer.com/)

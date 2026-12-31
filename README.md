@@ -1,5 +1,5 @@
 
-> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=awesome-swe-interview). Instant download, one confirm email, unsubscribe anytime.
+> 📥 **Free ($0):** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-swe-interview). Leave the price at $0 and enter your email; the PDF is ready right away. You may get a few follow-up emails and can unsubscribe any time.
 <p align="center">
   <h1 align="center">SWE Interview Field Guide</h1>
   <p align="center">
@@ -8,7 +8,7 @@
   </p>
 </p>
 
-<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-swe-interview">Check your interview answer</a> &nbsp;|&nbsp; <strong>Weekly drill packs:</strong> <a href="https://valenx.org/go/pass-y?utm_source=github&utm_campaign=awesome-swe-interview&utm_content=readme">Valenx Pass</a>, $79/yr, a new drill pack every Monday, cancel anytime.</p>
+<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=awesome-swe-interview">Check your interview answer</a> &nbsp;|&nbsp; <strong>Full kit:</strong> <a href="https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-swe-interview">AI Engineer Interview Kit</a>, $19.99</p>
 
 <p align="center">
   <a href="https://github.com/Johnnnmai/awesome-swe-interview/stargazers"><img src="https://img.shields.io/github/stars/Johnnnmai/awesome-swe-interview?style=social" alt="GitHub Stars"></a>
@@ -33,13 +33,13 @@ Everything here is based on real data: 1,850+ actual job descriptions, real inte
 
 This repo exists to become the go-to resource for software engineering careers - role analysis, interview questions, career transition paths, portfolio strategy, and curated resources. All in one place. All backed by data.
 
-Star this repo to keep an eye on updates. Visit [valenx.org](https://valenx.org/?utm_source=github&utm_medium=readme&utm_content=awesome-swe-interview_L34) for more SWE career resources.
+Star this repo to keep an eye on updates. Interview guides and free cheat sheets are on [our Gumroad page](https://sirjohnnymai.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=awesome-swe-interview).
 
 ### 📘 Sponsored by
 
-[The 0→1 SWE Interview Playbook](https://valenx.org/books/swe?utm_source=github&utm_medium=readme&utm_content=awesome-swe-interview_L38) - A Silicon Valley System for Coding Interviews and System Design. Built from 200+ real SWE interview loops at Google, Amazon, Meta, Apple.
+[The 0→1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM) - A Silicon Valley System for Coding Interviews and System Design. Built from 200+ real SWE interview loops at Google, Amazon, Meta, Apple.
 
-<a href="https://valenx.org/books/swe?utm_source=github&utm_medium=readme&utm_content=awesome-swe-interview_L40"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0H1F83LCM"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
+<a href="https://www.amazon.com/dp/B0H1F83LCM"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0H1F83LCM"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
 
 ---
 
@@ -171,8 +171,6 @@ A 4-part live event series covering the SWE career lifecycle.
 | [Defining the role](webinars/02-defining-the-role.md) | Role landscape | Job titles, skill requirements, career levels |
 | [The interview process](webinars/03-the-interview-process.md) | Cracking the coding interview | DSA patterns, system design, behavioral prep |
 | [Take-home assignments](webinars/04-take-home-assignments.md) | Practical coding tests | Assignment types, evaluation rubrics, submission strategy |
-
-Follow [valenx.org](https://valenx.org/?utm_source=github&utm_medium=readme&utm_content=awesome-swe-interview_L173) for event announcements.
 
 [⬆ back to top](#swe-interview-field-guide)
 

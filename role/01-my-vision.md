@@ -1,6 +1,6 @@
 # My Vision of the Software Engineer Role
 
-From [The 0→1 SWE Interview Playbook](https://valenx.org/books/swe)
+From [The 0→1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM)
 
 I have led hiring loops for SWE roles at Amazon as an AI/Robotics Lead PM. I have reviewed hundreds of coding submissions, sat through system design presentations, and debriefed with hiring committees. What I share here is not theory. It is what I have seen separate the engineers who get offers from those who don't.
 

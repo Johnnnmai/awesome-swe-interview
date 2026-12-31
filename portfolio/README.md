@@ -196,4 +196,4 @@ Keep it between 50 and 150 lines. A wall of text gets skimmed. No README gets sk
 
 ## Next Steps
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe).
+For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).

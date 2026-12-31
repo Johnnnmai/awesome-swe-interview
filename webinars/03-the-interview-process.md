@@ -83,6 +83,6 @@ Behavioral (2-3 weeks):
 
 ## Resources
 
-- [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe) for 200+ real interview examples
+- [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM) for 200+ real interview examples
 - [NeetCode Roadmap](https://neetcode.io/roadmap) for structured problem practice
 - [interviewing.io](https://interviewing.io/) for anonymous mock interviews

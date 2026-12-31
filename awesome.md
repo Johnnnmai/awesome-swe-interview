@@ -2,7 +2,7 @@
 
 Curated collection of resources for software engineering: practitioner stories, system design guides, company engineering blogs, books, courses, and coding challenge platforms.
 
-Maintained as a companion to [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe).
+Maintained as a companion to [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## SWE Interview Experiences
@@ -90,7 +90,7 @@ Curated question banks and structured problem sets for coding interviews.
 
 8. [Sean Prashad's LeetCode Patterns](https://seanprashad.com/leetcode-patterns/) - Problems organized by pattern with difficulty filtering. Helps you build pattern recognition rather than memorizing individual solutions.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 SWE Interview Playbook](https://valenx.org/books/swe).
+For a structured deep-dive with 200+ real interview examples, check out [The 0 to 1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Coding Practice Platforms

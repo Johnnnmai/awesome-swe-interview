@@ -2,7 +2,7 @@
 
 What to learn and in what order, based on skill demand from 1,200+ SWE job descriptions and real hiring data across FAANG, growth-stage, and Series A companies.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0->1 SWE Interview Playbook](https://valenx.org/books/swe).
+For a structured deep-dive with 200+ real interview examples, check out [The 0->1 SWE Interview Playbook](https://www.amazon.com/dp/B0H1F83LCM).
 
 
 ## Core Skills
